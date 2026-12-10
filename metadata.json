@@ -1,0 +1,6 @@
+{
+  "name": "T Square Solutions — A4 Bill Formatter",
+  "description": "Production-grade A4 single-page invoice and bill formatter for T Square Solutions with live preview, UPI QR generation, and saved bills management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
